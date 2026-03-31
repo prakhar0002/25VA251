@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // function 
+        // normal function \
+        // without parameters 
+        function demo(){
+             console.log("Hello 35")
+
+        }
+        demo(); // function calling 
+
+        // with parameters 
+        function demo(text){
+            console.log("Hello" + text);
+        }
+        demo("React");
+        // with default parameters 
+
+        function cal(a,b=30){
+            console.log("addition of two numbers is " + (a+b));
+        }
+        demo("React");
+        cal(12);
+        demo();
+
+        // anonynomus function 
+
+        let msg=function(){
+            console.log("Hello Advanced 35");
+        };
+    //     msg();
+    //     // share code for above function i.e. arrow function 
+    //     // let msg1=()=>console.log("Hello function as an arrow");
+    //     // msg1();
+
+    //    let add=(a,b)=>{
+    //     console.log("First number is" +a);
+    //     console.log("Second number is " +b);
+    //     console.log("addition of two number is " + (a+b));
+    //    }
+
+    //    add(4,5);
+
+    ( function(){
+        console.log("IIFE in 35");
+    })();
+    // IITFE using arrow
+
+ (()=>console.log("IITFE using arrow"))();
+
+ // callback function
+
+
+ function mul(callback){
+    var num1=10;
+    console.log("First valu is " + num1);
+    var num2=20;
+    console.log("Second value is " + num2);
+    var res=num1*num2;
+    callback(res);
+
+
+ }
+ function result(res){
+    console.log("Multiplication is " + res);
+ }
+ mul(result);
+
+
+
+ //  call back function using settimeout API
+//  function loading(){
+//     document.writein("loading.....")
+
+// };
+//  settimeout(msg2,2000);
+//  loading();
+
+//  // map filter and reduce 
+
+//  let num=[3,4,5,7];
+//  let finalresult=map.num((n=>n*2));
+//  console.log(finalresult);
+
+        // let finalresult2=num.reduce((total,n)=>total+n);
+        // console.log(finalresult2);
+
+        // let promise=new promise(function(resolve,reject){
+
+        //     let age=25;
+        //     if(age>=18){
+        //         resolve("Valid age");
+        //     }
+        //     else{
+        //         reject("wait for next year");
+        //     }
+        // // ));
+        // // promise.then(result=>console.log(result)
+        async function userdata(){
+
+      try{
+        let data=await fetch('https://dummyjson.com/products');
+        let updatedData=await data.json();
+        console.log(updatedData);
+      }
+
+      catch(error){
+        console.log("Not fetched " + error);
+
+
+      }
+
+    }
+     userdata();
+    //local storage
+
+    let userInfo={
+        name:"John",
+        age:23,
+        mob:97978976246,
+        eMail:"john24@gmail.com"
+    }
+    
+    localStorage.setItem('prefrences',JSON.stringify(userInfo));
+
+    let storagePrefrence=JSON.parse(localStorage.getItem
+    ('preference'));
+    console.log(storagePrefrence.name);
+
+    
+
+
+
+
+        
+
+        
+
+           
+
+            
+        
+
+    
+    </script>
+    
+
+</body>
+</html>
